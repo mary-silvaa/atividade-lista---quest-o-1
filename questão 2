@@ -1,0 +1,21 @@
+program menorcomfilho;
+var 
+    nome: string;
+    idade,filhos: integer;
+begin
+  write('qual seu nome?');
+  readln(nome);
+  
+  write('qual sua idade?');
+  readln(idade);
+  
+  write('quantos filhos?');
+  readln(filhos);
+  
+  if (idade <18) and (filhos >0) then
+    writeln('menor de idade com filhos');
+    
+  else 
+    writeln('não se aplica');
+ 
+end.
