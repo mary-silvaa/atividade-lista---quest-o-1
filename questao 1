@@ -1,0 +1,25 @@
+program brindedenatal;
+var 
+    nome, estadocivil: string;
+    idade, qtdfilhos: integer;
+begin
+  write('qual seu nome');
+  readln(nome);
+  
+  write('qual sua idade');
+  readln(idade);
+  
+  write('qual seu estado civil? solteira/ casada/ viúva...');
+  readln(estadocivil);
+  
+  write('quantos filhos?');
+  readln(qtdfilhos);
+  
+  if (estadocivil = 'viúva') then
+    writeln('Parabéns! Você terá direito ao brinde de natal');
+  if (qtdfilhos>0) then
+    writeln('Parabéns! Você terá direito ao brinde de natal');
+  else
+    writeln('Infelizmente, você não terá direito ao brinde de natal');
+  
+end.
